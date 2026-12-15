@@ -11,7 +11,7 @@ export function renderWelcomeEmail(order: Order, from: string): { subject: strin
     .map((l) => `<li>${l.quantity} × ${l.title} — ${l.price.toFixed(2)} ${order.currencyCode}</li>`)
     .join("");
   const subject = `Welcome, ${name}! Your order ${order.name} is confirmed 🎉`;
-  const html = `<!doctype html><html><body style="font-family:-apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;margin:0;padding:24px;">
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${subject}</title></head><body style="font-family:-apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;margin:0;padding:24px;">
   <div style="max-width:520px;margin:0 auto;background:#fff;border-radius:12px;padding:28px;">
     <h1 style="font-size:20px;margin:0 0 8px;">Thanks for your first order, ${name}! 🎉</h1>
     <p style="color:#444;margin:0 0 16px;">We're getting <strong>${order.name}</strong> ready. Here's what you ordered:</p>
