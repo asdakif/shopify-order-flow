@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.log
+.env
+.DS_Store
+
+# Generated outputs (keep the committed samples for the portfolio)
+out/*
+!out/sample-orders-sheet.csv
+!out/sample-welcome-email.html
+
+# Idempotency state
+.state/

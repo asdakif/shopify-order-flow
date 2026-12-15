@@ -1,0 +1,26 @@
+[
+  {
+    "id": "6001", "name": "#2001", "createdAt": "2026-12-15T08:12:00.000Z", "currencyCode": "USD",
+    "totalPrice": 48.0, "financialStatus": "paid",
+    "customer": { "id": "c-1", "email": "ayse@example.com", "firstName": "Ayşe", "lastName": "Demir", "ordersCount": 1 },
+    "lines": [{ "title": "Classic Tee — M", "quantity": 2, "price": 24.0 }]
+  },
+  {
+    "id": "6002", "name": "#2002", "createdAt": "2026-12-15T08:40:00.000Z", "currencyCode": "USD",
+    "totalPrice": 33.5, "financialStatus": "paid",
+    "customer": { "id": "c-2", "email": "john@example.com", "firstName": "John", "lastName": "Carter", "ordersCount": 4 },
+    "lines": [{ "title": "Canvas Tote — Black", "quantity": 1, "price": 18.0 }, { "title": "Cold Brew Concentrate 250ml", "quantity": 1, "price": 15.5 }]
+  },
+  {
+    "id": "6003", "name": "#2003", "createdAt": "2026-12-15T09:05:00.000Z", "currencyCode": "USD",
+    "totalPrice": 29.0, "financialStatus": "pending",
+    "customer": { "id": "c-3", "email": "mia@example.com", "firstName": "Mia", "lastName": "Olsen", "ordersCount": 1 },
+    "lines": [{ "title": "Linen Cap — Blue", "quantity": 1, "price": 29.0 }]
+  },
+  {
+    "id": "6004", "name": "#2004", "createdAt": "2026-12-15T09:22:00.000Z", "currencyCode": "USD",
+    "totalPrice": 60.0, "financialStatus": "paid",
+    "customer": { "id": "c-4", "email": "sara@example.com", "firstName": "Sara", "lastName": "Yılmaz", "ordersCount": 1 },
+    "lines": [{ "title": "Enamel Mug", "quantity": 5, "price": 12.0 }]
+  }
+]

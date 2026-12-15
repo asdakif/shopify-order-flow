@@ -1,0 +1,4 @@
+order,date,customer,email,items,total,currency
+"#2001","2026-12-15","Ayşe Demir","ayse@example.com","2x Classic Tee — M","48.00","USD"
+"#2002","2026-12-15","John Carter","john@example.com","1x Canvas Tote — Black; 1x Cold Brew Concentrate 250ml","33.50","USD"
+"#2004","2026-12-15","Sara Yılmaz","sara@example.com","5x Enamel Mug","60.00","USD"
