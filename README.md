@@ -91,4 +91,11 @@ TypeScript · Node 20 · Vitest · zero runtime dependencies (native `fetch`).
 
 ---
 
+## More e-commerce automation demos
+
+- **[shopify-daily-ops-bot](https://github.com/asdakif/shopify-daily-ops-bot)** — automated daily sales / low-stock / refund report to Slack + HTML, with retries and idempotency.
+- More on my GitHub: **[github.com/asdakif](https://github.com/asdakif)**
+
+---
+
 *Built by Akif — automation & backend integration for e-commerce. Want this wired to your store? Let's talk.*
